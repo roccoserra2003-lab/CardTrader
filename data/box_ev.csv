@@ -537,3 +537,17 @@ date,set_code,set_name,product,box_price,ev_net,ratio,prob_profit,median,p10,p90
 2026-11-27,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,190.04,0.593,0.06,161.22,118.98,264.68,1.0,,0.635,0.557
 2026-11-27,ecl,Lorwyn Eclipsed,Play Booster Box,109.99,77.91,0.708,0.134,74.47,42.12,116.69,1.0,,0.685,0.689
 2026-11-27,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,178.01,0.474,0.016,163.38,108.74,236.48,1.0,,0.453,0.441
+2026-11-28,trk,Star Trek,Play Booster Box,105.63,103.17,0.977,0.428,99.79,67.26,146.7,1.0,,0.976,0.771
+2026-11-28,trk,Star Trek,Collector Booster Box,357.63,321.8,0.9,0.23,294.52,215.12,415.64,1.0,,0.986,0.835
+2026-11-28,fra,Reality Fracture,Play Booster Box,110.64,69.26,0.626,0.081,62.48,40.48,106.04,1.0,,0.596,0.605
+2026-11-28,fra,Reality Fracture,Collector Booster Box,270.53,187.4,0.693,0.104,165.57,116.42,274.21,1.0,,0.654,0.65
+2026-11-28,hob,The Hobbit,Play Booster Box,120.64,49.25,0.408,0.023,44.51,18.5,87.49,1.0,,0.425,0.404
+2026-11-28,hob,The Hobbit,Collector Booster Box,590.64,435.36,0.737,0.173,397.4,244.75,715.68,1.0,,0.77,0.698
+2026-11-28,msh,Marvel Super Heroes,Play Booster Box,90.57,56.86,0.628,0.125,49.92,26.97,95.93,1.0,,0.593,0.616
+2026-11-28,msh,Marvel Super Heroes,Collector Booster Box,348.64,266.32,0.764,0.122,232.34,163.65,362.39,1.0,,0.597,0.718
+2026-11-28,sos,Secrets of Strixhaven,Play Booster Box,105.64,61.0,0.577,0.079,54.65,34.08,99.05,1.0,,0.574,0.55
+2026-11-28,sos,Secrets of Strixhaven,Collector Booster Box,419.9,270.05,0.643,0.09,222.26,151.02,400.86,1.0,,0.489,0.619
+2026-11-28,tmt,Teenage Mutant Ninja Turtles,Play Booster Box,70.64,43.36,0.614,0.073,40.56,23.01,66.54,1.0,,0.626,0.6
+2026-11-28,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,190.06,0.593,0.055,162.61,120.01,263.35,1.0,,0.633,0.558
+2026-11-28,ecl,Lorwyn Eclipsed,Play Booster Box,109.99,78.11,0.71,0.137,74.96,42.33,116.45,1.0,,0.684,0.687
+2026-11-28,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,175.29,0.467,0.012,162.0,108.3,233.78,1.0,,0.446,0.441
