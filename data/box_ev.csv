@@ -551,3 +551,17 @@ date,set_code,set_name,product,box_price,ev_net,ratio,prob_profit,median,p10,p90
 2026-11-28,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,190.06,0.593,0.055,162.61,120.01,263.35,1.0,,0.633,0.558
 2026-11-28,ecl,Lorwyn Eclipsed,Play Booster Box,109.99,78.11,0.71,0.137,74.96,42.33,116.45,1.0,,0.684,0.687
 2026-11-28,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,175.29,0.467,0.012,162.0,108.3,233.78,1.0,,0.446,0.441
+2026-11-29,trk,Star Trek,Play Booster Box,110.63,101.43,0.917,0.339,97.32,63.0,143.46,1.0,,0.954,0.727
+2026-11-29,trk,Star Trek,Collector Booster Box,354.27,318.23,0.898,0.231,292.07,210.71,413.13,1.0,,0.99,0.834
+2026-11-29,fra,Reality Fracture,Play Booster Box,110.64,69.1,0.625,0.085,62.96,40.26,107.46,1.0,,0.592,0.604
+2026-11-29,fra,Reality Fracture,Collector Booster Box,284.63,185.88,0.653,0.081,166.06,114.98,267.56,1.0,,0.661,0.616
+2026-11-29,hob,The Hobbit,Play Booster Box,120.59,49.13,0.407,0.021,43.73,18.31,85.46,1.0,,0.426,0.404
+2026-11-29,hob,The Hobbit,Collector Booster Box,585.64,431.54,0.737,0.173,388.0,242.23,717.48,1.0,,0.77,0.702
+2026-11-29,msh,Marvel Super Heroes,Play Booster Box,90.57,56.91,0.628,0.125,50.25,26.63,94.9,1.0,,0.596,0.616
+2026-11-29,msh,Marvel Super Heroes,Collector Booster Box,348.64,266.68,0.765,0.108,232.01,164.51,354.57,1.0,,0.595,0.719
+2026-11-29,sos,Secrets of Strixhaven,Play Booster Box,105.64,60.45,0.572,0.078,54.13,33.64,99.36,1.0,,0.57,0.547
+2026-11-29,sos,Secrets of Strixhaven,Collector Booster Box,419.9,269.22,0.641,0.095,220.36,149.63,407.58,1.0,,0.469,0.618
+2026-11-29,tmt,Teenage Mutant Ninja Turtles,Play Booster Box,70.64,43.06,0.61,0.069,40.89,22.81,66.57,1.0,,0.616,0.596
+2026-11-29,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,191.51,0.597,0.055,163.26,118.84,260.72,1.0,,0.638,0.56
+2026-11-29,ecl,Lorwyn Eclipsed,Play Booster Box,111.99,77.05,0.688,0.116,73.82,41.45,114.69,1.0,,0.684,0.672
+2026-11-29,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,174.93,0.466,0.014,162.22,105.82,235.37,1.0,,0.439,0.439
