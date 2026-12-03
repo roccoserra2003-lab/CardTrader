@@ -1,4 +1,6 @@
 type,name,start,end,approx,source
+ban,"pioneer: 4 ban, 1 unban",2026-12-02,2026-12-02,False,ban
+ban,"modern: 2 ban, 0 unban",2026-12-02,2026-12-02,False,ban
 release,Uscita Marvel: Darkhold Destiny,2027-04-09,2027-04-09,False,scryfall
 br_window,Finestra annunci B&R dopo Marvel: Darkhold Destiny,2027-04-23,2027-05-14,True,calc
 release,Uscita Nauctis: The Sunken Realm,2027-02-05,2027-02-05,False,scryfall
@@ -23,5 +25,3 @@ br_window,Finestra annunci B&R dopo Avatar: The Last Airbender,2025-12-05,2025-1
 release,Uscita Marvel's Spider-Man,2025-09-26,2025-09-26,False,scryfall
 br_window,Finestra annunci B&R dopo Marvel's Spider-Man,2025-10-10,2025-10-31,True,calc
 rotation,Rotazione Standard con Nauctis: The Sunken Realm (escono i set del 2024),2027-02-05,2027-02-05,True,calc
-ban,"pioneer: 4 ban, 1 unban",2026-12-02,2026-12-02,False,ban
-ban,"modern: 2 ban, 0 unban",2026-12-02,2026-12-02,False,ban

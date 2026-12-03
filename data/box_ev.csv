@@ -593,3 +593,17 @@ date,set_code,set_name,product,box_price,ev_net,ratio,prob_profit,median,p10,p90
 2026-12-02,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,191.37,0.597,0.055,162.8,119.81,270.1,1.0,,0.638,0.558
 2026-12-02,ecl,Lorwyn Eclipsed,Play Booster Box,112.44,80.7,0.718,0.16,78.0,43.15,123.41,1.0,,0.705,0.693
 2026-12-02,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,179.05,0.477,0.016,162.08,108.95,234.54,1.0,,0.441,0.445
+2026-12-03,trk,Star Trek,Play Booster Box,105.64,100.0,0.947,0.389,96.34,63.39,141.89,1.0,,0.955,0.869
+2026-12-03,trk,Star Trek,Collector Booster Box,345.44,314.41,0.91,0.247,289.03,209.1,402.16,1.0,,1.017,0.822
+2026-12-03,fra,Reality Fracture,Play Booster Box,108.64,66.79,0.615,0.075,60.05,38.88,102.55,1.0,,0.602,0.602
+2026-12-03,fra,Reality Fracture,Collector Booster Box,284.62,182.69,0.642,0.081,160.75,111.84,264.24,1.0,,0.649,0.602
+2026-12-03,hob,The Hobbit,Play Booster Box,120.59,48.71,0.404,0.023,42.7,17.79,86.9,1.0,,0.422,0.4
+2026-12-03,hob,The Hobbit,Collector Booster Box,582.64,435.69,0.748,0.171,384.83,243.97,692.27,1.0,,0.78,0.702
+2026-12-03,msh,Marvel Super Heroes,Play Booster Box,90.57,58.92,0.651,0.152,50.78,27.74,100.33,1.0,,0.609,0.64
+2026-12-03,msh,Marvel Super Heroes,Collector Booster Box,348.64,270.27,0.775,0.116,236.0,166.41,359.62,1.0,,0.603,0.727
+2026-12-03,sos,Secrets of Strixhaven,Play Booster Box,105.64,62.08,0.588,0.08,56.25,35.06,99.41,1.0,,0.59,0.562
+2026-12-03,sos,Secrets of Strixhaven,Collector Booster Box,419.9,272.01,0.648,0.096,223.38,149.9,411.02,1.0,,0.449,0.622
+2026-12-03,tmt,Teenage Mutant Ninja Turtles,Play Booster Box,70.64,43.66,0.618,0.076,41.77,23.5,66.94,1.0,,0.628,0.61
+2026-12-03,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,194.11,0.605,0.057,165.45,120.15,264.8,1.0,,0.645,0.564
+2026-12-03,ecl,Lorwyn Eclipsed,Play Booster Box,112.54,87.67,0.779,0.153,77.81,43.48,123.15,1.0,,0.77,0.696
+2026-12-03,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,214.41,0.571,0.096,166.01,110.53,332.45,1.0,,0.537,0.448
