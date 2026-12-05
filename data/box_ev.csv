@@ -621,3 +621,17 @@ date,set_code,set_name,product,box_price,ev_net,ratio,prob_profit,median,p10,p90
 2026-12-04,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,195.57,0.61,0.061,167.5,122.54,272.0,1.0,,0.651,0.569
 2026-12-04,ecl,Lorwyn Eclipsed,Play Booster Box,110.64,88.27,0.798,0.177,78.8,44.46,123.95,1.0,,0.773,0.709
 2026-12-04,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,216.97,0.578,0.092,168.82,111.72,306.31,1.0,,0.54,0.451
+2026-12-05,trk,Star Trek,Play Booster Box,105.64,101.7,0.963,0.404,97.63,65.31,143.47,1.0,,0.969,0.91
+2026-12-05,trk,Star Trek,Collector Booster Box,340.64,312.74,0.918,0.254,284.37,206.39,395.81,1.0,,1.015,0.831
+2026-12-05,fra,Reality Fracture,Play Booster Box,108.64,66.01,0.608,0.066,59.79,38.22,100.1,1.0,,0.599,0.598
+2026-12-05,fra,Reality Fracture,Collector Booster Box,284.63,179.34,0.63,0.085,160.14,110.25,269.23,1.0,,0.636,0.596
+2026-12-05,hob,The Hobbit,Play Booster Box,120.59,49.41,0.41,0.028,42.89,17.81,89.12,1.0,,0.429,0.399
+2026-12-05,hob,The Hobbit,Collector Booster Box,582.64,444.34,0.763,0.189,398.14,249.54,719.12,1.0,,0.784,0.702
+2026-12-05,msh,Marvel Super Heroes,Play Booster Box,90.0,58.53,0.65,0.149,50.44,27.45,98.67,1.0,,0.616,0.64
+2026-12-05,msh,Marvel Super Heroes,Collector Booster Box,348.64,267.45,0.767,0.107,236.64,163.24,353.39,1.0,,0.599,0.724
+2026-12-05,sos,Secrets of Strixhaven,Play Booster Box,105.64,63.6,0.602,0.095,56.11,35.59,104.22,1.0,,0.599,0.572
+2026-12-05,sos,Secrets of Strixhaven,Collector Booster Box,419.52,272.86,0.65,0.093,226.77,151.38,404.57,1.0,,0.448,0.624
+2026-12-05,tmt,Teenage Mutant Ninja Turtles,Play Booster Box,74.64,44.14,0.591,0.056,41.98,23.77,67.5,1.0,,0.629,0.582
+2026-12-05,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,194.43,0.606,0.058,166.05,122.12,266.24,1.0,,0.649,0.565
+2026-12-05,ecl,Lorwyn Eclipsed,Play Booster Box,110.64,87.39,0.79,0.173,78.26,43.32,124.63,1.0,,0.771,0.7
+2026-12-05,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,217.36,0.579,0.098,168.85,112.72,334.36,1.0,,0.541,0.455
