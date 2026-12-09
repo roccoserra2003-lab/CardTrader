@@ -677,3 +677,17 @@ date,set_code,set_name,product,box_price,ev_net,ratio,prob_profit,median,p10,p90
 2026-12-08,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,193.49,0.603,0.06,165.9,121.67,266.64,1.0,,0.653,0.564
 2026-12-08,ecl,Lorwyn Eclipsed,Play Booster Box,110.64,81.04,0.732,0.167,77.31,43.42,123.58,1.0,,0.708,0.706
 2026-12-08,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,186.78,0.497,0.015,171.49,114.26,246.92,1.0,,0.458,0.462
+2026-12-09,trk,Star Trek,Play Booster Box,110.54,103.64,0.938,0.369,99.91,66.34,146.92,1.0,,0.984,0.894
+2026-12-09,trk,Star Trek,Collector Booster Box,335.64,318.31,0.948,0.289,291.99,214.09,402.21,1.0,,1.043,0.842
+2026-12-09,fra,Reality Fracture,Play Booster Box,109.64,66.72,0.609,0.068,60.31,39.25,102.92,1.0,,0.6,0.59
+2026-12-09,fra,Reality Fracture,Collector Booster Box,283.64,179.41,0.633,0.088,159.83,110.17,270.35,1.0,,0.629,0.596
+2026-12-09,hob,The Hobbit,Play Booster Box,115.63,46.57,0.403,0.022,41.27,16.23,84.48,1.0,,0.405,0.398
+2026-12-09,hob,The Hobbit,Collector Booster Box,590.53,431.05,0.73,0.162,384.32,240.02,701.15,1.0,,0.769,0.68
+2026-12-09,msh,Marvel Super Heroes,Play Booster Box,90.0,58.53,0.65,0.154,49.83,27.44,100.28,1.0,,0.616,0.637
+2026-12-09,msh,Marvel Super Heroes,Collector Booster Box,350.59,269.04,0.767,0.109,235.36,164.07,357.16,1.0,,0.588,0.723
+2026-12-09,sos,Secrets of Strixhaven,Play Booster Box,105.64,63.83,0.604,0.093,56.25,34.54,103.35,1.0,,0.528,0.569
+2026-12-09,sos,Secrets of Strixhaven,Collector Booster Box,420.52,274.44,0.653,0.095,226.94,153.28,413.86,1.0,,0.447,0.626
+2026-12-09,tmt,Teenage Mutant Ninja Turtles,Play Booster Box,74.64,44.69,0.599,0.061,42.56,24.5,68.15,1.0,,0.633,0.586
+2026-12-09,tmt,Teenage Mutant Ninja Turtles,Collector Booster Box,320.63,189.47,0.591,0.054,162.51,118.88,262.28,1.0,,0.645,0.555
+2026-12-09,ecl,Lorwyn Eclipsed,Play Booster Box,110.64,79.67,0.72,0.15,76.47,42.26,120.27,1.0,,0.708,0.698
+2026-12-09,ecl,Lorwyn Eclipsed,Collector Booster Box,375.64,188.23,0.501,0.016,169.08,112.99,251.31,1.0,,0.46,0.462
